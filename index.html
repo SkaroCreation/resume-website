@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name - Résumé</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="profile">
+                <div class="profile-photo">
+                    <img src="https://via.placeholder.com/150x150/4a90e2/ffffff?text=Photo" alt="Profile Photo" id="profile-img">
+                </div>
+                <div class="profile-info">
+                    <h1 class="name">Your Name</h1>
+                    <h2 class="title">Professional Title</h2>
+                    <p class="summary">A brief professional summary highlighting your key skills and experience. Customize this section to reflect your unique value proposition.</p>
+                </div>
+            </div>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <a href="mailto:your.email@example.com">your.email@example.com</a>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <a href="tel:+1234567890">(123) 456-7890</a>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Your City, State</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-linkedin"></i>
+                    <a href="https://linkedin.com/in/yourprofile" target="_blank">LinkedIn</a>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-github"></i>
+                    <a href="https://github.com/yourusername" target="_blank">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="navigation">
+        <div class="container">
+            <ul>
+                <li><a href="#experience" data-section="experience">Experience</a></li>
+                <li><a href="#education" data-section="education">Education</a></li>
+                <li><a href="#skills" data-section="skills">Skills</a></li>
+                <li><a href="#projects" data-section="projects">Projects</a></li>
+                <li><a href="#certifications" data-section="certifications">Certifications</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="btn-secondary">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button id="print-resume" class="btn-primary">
+                    <i class="fas fa-print"></i> Print
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+            <section id="experience" class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-briefcase"></i>
+                    Work Experience
+                </h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">2020 - Present</div>
+                        <div class="timeline-content">
+                            <h3 class="job-title">Senior Software Engineer</h3>
+                            <h4 class="company">Company Name</h4>
+                            <ul class="job-description">
+                                <li>Led development of key features that improved user engagement by 25%</li>
+                                <li>Mentored junior developers and conducted code reviews</li>
+                                <li>Implemented CI/CD pipelines reducing deployment time by 50%</li>
+                                <li>Collaborated with cross-functional teams to deliver projects on time</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-date">2018 - 2020</div>
+                        <div class="timeline-content">
+                            <h3 class="job-title">Software Engineer</h3>
+                            <h4 class="company">Previous Company</h4>
+                            <ul class="job-description">
+                                <li>Developed and maintained web applications using modern frameworks</li>
+                                <li>Optimized database queries improving application performance by 30%</li>
+                                <li>Participated in agile development processes and sprint planning</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="education" class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-graduation-cap"></i>
+                    Education
+                </h2>
+                <div class="education-grid">
+                    <div class="education-item">
+                        <h3>Bachelor of Science in Computer Science</h3>
+                        <h4>University Name</h4>
+                        <p class="education-date">2014 - 2018</p>
+                        <p class="education-details">Relevant coursework: Data Structures, Algorithms, Software Engineering, Database Systems</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="skills" class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-code"></i>
+                    Technical Skills
+                </h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>Programming Languages</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">Java</span>
+                            <span class="skill-tag">TypeScript</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3>Frameworks & Libraries</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">Express</span>
+                            <span class="skill-tag">Django</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3>Tools & Technologies</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">Docker</span>
+                            <span class="skill-tag">AWS</span>
+                            <span class="skill-tag">PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects" class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-folder-open"></i>
+                    Featured Projects
+                </h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <h3>Project Name 1</h3>
+                        <p class="project-description">Brief description of your project, highlighting the technologies used and key features.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="#" target="_blank"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <h3>Project Name 2</h3>
+                        <p class="project-description">Another project showcasing different skills and technologies.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Django</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="#" target="_blank"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="certifications" class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-certificate"></i>
+                    Certifications
+                </h2>
+                <div class="certifications-grid">
+                    <div class="certification-item">
+                        <h3>AWS Certified Developer - Associate</h3>
+                        <p class="cert-issuer">Amazon Web Services</p>
+                        <p class="cert-date">2023</p>
+                    </div>
+                    
+                    <div class="certification-item">
+                        <h3>Professional Scrum Master I</h3>
+                        <p class="cert-issuer">Scrum.org</p>
+                        <p class="cert-date">2022</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Your Name. All rights reserved.</p>
+            <p>Last updated: <span id="last-updated"></span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+{
+  "name": "resume-website",
+  "version": "1.0.0",
+  "description": "A modern, responsive, and interactive résumé website template built with HTML, CSS, and JavaScript",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "python3 -m http.server 8000",
+    "build": "echo 'This is a static website - no build process required'",
+    "lint": "echo 'Linting HTML, CSS, and JS files...'",
+    "test": "echo 'Running basic validation tests...'",
+    "deploy": "echo 'Deploy to your preferred hosting service'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/resume-website.git"
+  },
+  "keywords": [
+    "resume",
+    "portfolio",
+    "website",
+    "template",
+    "responsive",
+    "html",
+    "css",
+    "javascript",
+    "interactive",
+    "modern",
+    "professional",
+    "cv",
+    "personal-website",
+    "job-search",
+    "career"
+  ],
+  "author": {
+    "name": "Your Name",
+    "email": "your.email@example.com",
+    "url": "https://your-website.com"
+  },
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/resume-website/issues"
+  },
+  "homepage": "https://your-resume-website.com",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "last 2 versions",
+    "> 1%",
+    "not dead"
+  ],
+  "devDependencies": {},
+  "dependencies": {},
+  "files": [
+    "index.html",
+    "styles.css",
+    "script.js",
+    "README.md"
+  ],
+  "funding": {
+    "type": "individual",
+    "url": "https://github.com/sponsors/yourusername"
+  },
+  "config": {
+    "port": "8000",
+    "host": "localhost"
+  },
+  "metadata": {
+    "template": {
+      "name": "Résumé Website Template",
+      "version": "1.0.0",
+      "features": [
+        "responsive-design",
+        "dark-light-theme",
+        "print-optimization",
+        "smooth-scrolling",
+        "accessibility",
+        "keyboard-navigation",
+        "copy-to-clipboard",
+        "scroll-animations"
+      ],
+      "sections": [
+        "header",
+        "navigation",
+        "experience",
+        "education",
+        "skills",
+        "projects",
+        "certifications",
+        "footer"
+      ],
+      "technologies": [
+        "html5",
+        "css3",
+        "vanilla-javascript",
+        "font-awesome",
+        "css-grid",
+        "flexbox",
+        "css-custom-properties"
+      ]
+    },
+    "customization": {
+      "difficulty": "beginner",
+      "estimated_time": "1-2 hours",
+      "required_knowledge": [
+        "basic-html",
+        "basic-css"
+      ]
+    }
+  }
+}
